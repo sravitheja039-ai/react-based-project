@@ -1,0 +1,36 @@
+{
+  "name": "namste_react",
+  "version": "1.0.0",
+  "description": "this is namaste react by akshay saini",
+  "keywords": [
+    "namaste",
+    "react"
+  ],
+  "homepage": "https://github.com/sravitheja039-ai/react-based-project#readme",
+  "bugs": {
+    "url": "https://github.com/sravitheja039-ai/react-based-project/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sravitheja039-ai/react-based-project.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4"
+  },
+  "dependencies": {
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "browserslist":[
+    "last 2 version"
+  ]
+
+}
