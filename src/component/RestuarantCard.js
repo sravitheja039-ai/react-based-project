@@ -1,16 +1,23 @@
-const RestuarantCard=({resData})=>{
-    return(
-        <div className="res-card">
-            <img src={resData.cloudinaryImageId} alt={resData.name} />
-            <h3>{resData.name}</h3>
+const RestuarantCard = ({ resData }) => {
+  return (
+    <div className="res-card">
+      <img
+        className="res-logo"
+        src={resData.image}
+        alt={resData.name}
+      />
 
-            <h4>{resData.cousines}</h4>
-            <h4>{resData.avgRating}</h4>
-            <h4>{resData.costForTwo}</h4>
-            <h4>{resData.areaName}</h4>
-            
-        </div>
-    )
-}
+      <h3>{resData.name}</h3>
 
-export default RestuarantCard
+      <h4>{resData.cuisine}</h4>
+
+      <h4>⭐ {resData.rating}</h4>
+
+      <h4>{resData.prepTimeMinutes} mins</h4>
+
+      <h4>{resData.difficulty}</h4>
+    </div>
+  );
+};
+
+export default RestuarantCard;

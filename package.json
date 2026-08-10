@@ -26,11 +26,13 @@
     "parcel": "^2.16.4"
   },
   "dependencies": {
+    "dom": "^0.0.3",
     "react": "^19.2.8",
-    "react-dom": "^19.2.8"
+    "react-dom": "^19.2.8",
+    "react-router": "^8.3.0",
+    "react-router-dom": "^6.30.4"
   },
-  "browserslist":[
+  "browserslist": [
     "last 2 version"
   ]
-
 }
