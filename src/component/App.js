@@ -8,13 +8,19 @@ import About from "./About";
 import Contact from "./Contact";
 import Error from "./Eror";
 import RestaurantMenu from "./ResturantMenu";
+import {Provider} from "react-redux"
+import Appstore from "./utils/Appstore";
 
 const AppLayout = () => {
   return (
+    <Provider store={Appstore}>
+
+   
     <div className="app">
       <Header />
       <Outlet />
     </div>
+     </Provider>
   );
 };
 
